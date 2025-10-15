@@ -1,0 +1,47 @@
+html, body, #root {
+  height: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #111426;
+}
+
+body {
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #111426;
+}
+
+/* scrollbar */
+
+/* width */
+::-webkit-scrollbar {
+    height: 4px;
+    width: 8px;
+  }
+  
+  /* Track */
+  ::-webkit-scrollbar-track {
+    border-radius: 10px;
+  }
+  
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #151a34;
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb:horizontal {
+    background: #060c18;
+    border-radius: 10px;
+  }
+  
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
